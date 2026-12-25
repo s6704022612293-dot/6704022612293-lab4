@@ -1,23 +1,49 @@
 <!DOCTYPE html>
-<html lang="th">
+<html lang="en">
 <head>
   <meta charset="UTF-8">
-  <title>My Web</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Passachon Salangam | My Web</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=Sarabun:wght@400;700">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
-  <h1 id="title">My Profile</h1>
-    <img src="images/profile.jpg" alt="รูปโปรไฟล์" width="300">
-
-
-  <p class="name">My name is Passachon Salangam</p>
-  <p>My nickname is Muay.</p>
-  <p>My hobbies are playing games, watching Anime, and reading novels.</p>
-  <p>My favorite food is Yum Mama .</p>
-  <p>My favorite color is Blue.</p>
-  <p>My favorite animal is Cat.</p>
-  <p>My favorite sport is Basketball.</p>
-  <p>My favorite song is Shape of You by Ed Sheeran.</p>
-
+  <header class="site-header">
+    <p class="logo">My Web</p>
+    <nav class="site-nav">
+      <a href="#profile">Home</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+  <main class="container">
+    <section class="card profile-card" id="profile">
+      <img src="images/profile.jpg" alt="Profile picture"
+        width="120" height="120">
+      <h1>Passachon Salangam</h1>
+      <p class="role">3rd Year, Mathematics for Computer Science</p>
+      <p class="bio">Hi, my nickname is Muay. My hobbies are playing games, watching anime,
+        and reading novels. My favorite food is Yum Mama, my favorite color is blue,
+        my favorite animal is the cat, my favorite sport is basketball, and my favorite
+        song is Shape of You by Ed Sheeran. See my work on
+        <a href="https://github.com/[GitHub username]">GitHub</a>
+      </p>
+      <a class="button" href="#contact">Contact Muay</a>
+    </section>
+    <section class="card notice" id="notice">
+      <h2>Announcement</h2>
+      <p>Welcome to my web page.</p>
+    </section>
+    <section class="card skills" id="skills">
+      <h2>Skills</h2>
+      <ul class="tag-list">
+        <li>HTML</li><li>CSS</li><li>Git</li>
+      </ul>
+    </section>
+  </main>
+  <footer class="site-footer" id="contact">
+    Contact me on GitHub | © 2026 Passachon Salangam</footer>
 </body>
 </html>
